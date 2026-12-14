@@ -1,0 +1,107 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #16002b, #45005d, #100020);
+  color: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  overflow-x: hidden;
+}
+
+.container {
+  background: #ffffff12;
+  border: 1px solid #ffffff35;
+  backdrop-filter: blur(15px);
+  border-radius: 25px;
+  padding: 45px 25px;
+  width: 100%;
+  max-width: 550px;
+  text-align: center;
+  box-shadow: 0 0 50px #bd00ff40;
+}
+
+.emoji {
+  font-size: 85px;
+  margin-bottom: 20px;
+  animation: pulse 1.5s infinite;
+}
+
+h1 {
+  font-size: 30px;
+  margin-bottom: 20px;
+  color: #ff4fd8;
+}
+
+p {
+  color: #eee;
+  font-size: 17px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+button {
+  background: linear-gradient(90deg, #ff00a8, #7900ff);
+  color: white;
+  padding: 16px 25px;
+  border: none;
+  border-radius: 12px;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  transition: transform .2s, box-shadow .2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #ff00b8;
+}
+
+.hidden {
+  display: none !important;
+}
+
+#game {
+  margin-top: 30px;
+}
+
+#fugir {
+  position: relative;
+  margin: 20px;
+}
+
+.trolado {
+  color: #ffeb00;
+  animation: shake .3s infinite;
+}
+
+.sound-btn {
+  display: block;
+  margin: 30px auto 0;
+  background: #ffffff20;
+  border: 1px solid #ffffff40;
+}
+
+.rodape {
+  margin-top: 25px;
+  font-size: 12px;
+  opacity: .6;
+}
+
+@keyframes pulse {
+  50% { transform: scale(1.15) rotate(5deg); }
+}
+
+@keyframes shake {
+  0%, 100% { transform: rotate(0); }
+  25% { transform: rotate(-2deg); }
+  75% { transform: rotate(2deg); }
+}
